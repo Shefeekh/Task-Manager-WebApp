@@ -1,0 +1,26 @@
+{% extends 'tasks/base.html' %}
+
+{% block content %}
+
+<h2>Edit: {{ form.instance.title }}</h2>
+<form method="POST">
+    {% csrf_token %}
+    <div>
+        <label>Title:</label>
+        {{ form.title }}
+
+    </div>
+
+    <div>
+        <label>Description</label>
+        {{ form.description }}
+    </div>
+
+    {{form.errors}}
+
+    
+    <button type="submit">Save Changes</button>
+</form>
+<a href="{% url 'task_list' %}">Back to Task List</a>
+
+{% endblock %}
