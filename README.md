@@ -1,50 +1,74 @@
-# Task Manager (Django + REST API)
+Built as part of my backend development learning to understand real-world API design and user-based data handling.
 
-## 🚀 Features
-- User Authentication (Login / Signup / Logout)
-- Create, Update, Delete Tasks
+
+💠 Task Manager Web Application (Django + DRF)
+
+A full-stack task management web application built using Django and Django REST Framework.
+
+This application allows users to manage tasks with full CRUD functionality, search and filter tasks, and interact with the system through both a web interface and REST API.
+
+---
+
+💠 🔍 Key Features
+
+- User Authentication (Signup, Login, Logout)
+- Task CRUD Operations (Create, Update, Delete)
 - Mark tasks as Completed / Pending
-- Search (title + description)
-- Filter (All / Pending / Completed)
-- Pagination
-- REST API with full CRUD
-- User-specific task access
+- Search functionality (Title + Description)
+- Filter tasks (All / Pending / Completed)
+- Pagination for task lists
+- REST API using Django REST Framework
+- User-specific data isolation (each user sees only their tasks)
 
-## 🛠 Tech Stack
-- Python
-- Django
-- Django REST Framework
-- SQLite
-- Bootstrap
+---
 
-## 🔌 API Endpoints
+💠 ⚙️ Backend Architecture
 
-| Method | Endpoint | Description |
-|-------|--------|------------|
-| GET | /api/tasks/ | List tasks |
-| POST | /api/tasks/ | Create task |
-| GET | /api/tasks/{id}/ | Get single task |
-| PUT | /api/tasks/{id}/ | Update task |
-| DELETE | /api/tasks/{id}/ | Delete task |
+- Built using Django MVC pattern
+- REST API implemented using ViewSets
+- Serializer layer used for model-to-JSON conversion
+- Query filtering using Django ORM and Q objects
+- Authentication enforced using permission classes
 
-## 🔐 Authentication
-- Session-based authentication
-- Only logged-in users can access API
+---
 
-## 📌 Key Learnings
-- Django CRUD operations
-- REST API development
-- Serializer usage
-- Authentication & permissions
-- Query filtering using Q objects
-- Clean architecture using ViewSets
+💠 🧠 What I Learned
 
-## ⚙️ Setup
+- Designing and building REST APIs
+- Handling user authentication and permissions
+- Structuring Django applications for scalability
+- Using ViewSets to simplify API logic
+- Debugging real-world backend issues
 
-```bash
-git clone <your-repo>
-cd task-manager
-python -m venv venv
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py runserver
+---
+
+💠 📸 Screenshots
+
+### Home
+![Dashboard](screenshots/Overall-view.png)
+
+### Task List
+![Task List](screenshots/task-list.png)
+
+### Login Page
+![Login](screenshots/login-page.png)
+
+### API View
+![API](screenshots/api-view.png)
+
+### Add Task 
+![Add Task](screenshots/add-task.png)
+
+---
+
+💠 🔌 API Overview
+
+The application exposes RESTful endpoints for task management:
+
+- `GET /api/tasks/` → Retrieve all tasks
+- `POST /api/tasks/` → Create new task
+- `GET /api/tasks/{id}/` → Retrieve task details
+- `PUT /api/tasks/{id}/` → Update task
+- `DELETE /api/tasks/{id}/` → Delete task
+
+All endpoints are protected and require authentication.
